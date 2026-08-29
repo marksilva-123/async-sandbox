@@ -65,7 +65,7 @@ document.getElementById("btn-async").addEventListener("click", async () => {
   }
 });
 
-// TASK 4 — Real Fetch
+// TASK 4: Fetch Joke with Fetch API
 
 document.getElementById("btn-fetch").addEventListener("click", async () => {
   const out = document.getElementById("out-fetch");
