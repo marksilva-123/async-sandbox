@@ -91,7 +91,7 @@ document.getElementById("btn-fetch").addEventListener("click", async () => {
   }
 });
 
-// TASK 5 — Axios Version
+// TASK 5: Fetch Joke with Axios
 
 document.getElementById("btn-axios").addEventListener("click", async () => {
   const out = document.getElementById("out-axios");
