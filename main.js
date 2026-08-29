@@ -17,7 +17,7 @@ document.getElementById("btn-delay").addEventListener("click", async () => {
 });
 
 
-// TASK 2 — Promise Chain
+// TASK 2 — Promise Chain Demo
 
 const fakeApi = (label, ms) => {
   return wait(ms).then(() => `[${label}]`);
