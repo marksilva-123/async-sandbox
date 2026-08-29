@@ -111,7 +111,7 @@ document.getElementById("btn-axios").addEventListener("click", async () => {
   }
 });
 
-// TASK 6 — Parallel Requests with Promise.all
+// TASK 6: Parallel Requests with Promise.all
 
 document.getElementById("btn-parallel").addEventListener("click", async () => {
   const out = document.getElementById("out-parallel");
