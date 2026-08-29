@@ -1,4 +1,4 @@
-// TASK 1 — Wait Promise
+// TASK 1 — Wait Promise  Utility
 
 const wait = (ms) => {
   return new Promise((resolve) => {
@@ -11,7 +11,7 @@ document.getElementById("btn-delay").addEventListener("click", async () => {
 
   out.textContent = "Waiting 2 seconds...";
 
-  await wait(2000);
+  await wait(2000);g
 
   out.textContent = "Done!";
 });
