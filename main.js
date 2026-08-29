@@ -47,7 +47,7 @@ document.getElementById("btn-chain").addEventListener("click", () => {
 });
 
 
-// TASK 3 — Async / Await Rewrite
+// TASK 3  Async /Await Rewrite
 
 document.getElementById("btn-async").addEventListener("click", async () => {
   const out = document.getElementById("out-async");
